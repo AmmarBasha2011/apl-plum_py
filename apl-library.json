@@ -1,20 +1,20 @@
 {
-  "name": "plum_py",
-  "package": "plum-py",
-  "version": "1.0.0",
-  "title": "مكتبة plum_py — مكتبة plum للغة APL للغة APL",
-  "description": "مكتبة plum للغة APL. كلمات عربية للغة APL تلف حزمة plum.",
-  "entry": "plum_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "plum-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plum_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plum_py"
+ "name": "plum_py",
+ "package": "plum-py",
+ "version": "1.0.0",
+ "title": "مكتبة plum_py للغة APL",
+ "description": "مكتبة plum للغة APL. كلمات عربية للغة APL تلف حزمة plum.",
+ "entry": "plum_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "plum-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plum_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plum_py"
 }
